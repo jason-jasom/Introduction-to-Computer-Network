@@ -1,6 +1,6 @@
 # Socket Programming and HTTP Protocol
 
-The project can show all the hyperlinks in a given web page.
+The project can show all the hyperlinks in a given web page. The main objective is to practice socket programming and try to use the HTTP protocol. 
 
 Detail is in readme.pdf.
 
